@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AF Collection — Men's Accessories</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-circle">AF</div>
+        <div class="brand-text">
+          <h1>AF Collection</h1>
+          <p class="tagline">Luxury That Speaks — Crafted for the Modern Man</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn" data-filter="all">All</button>
+        <button class="nav-btn" data-filter="Watches">Watches</button>
+        <button class="nav-btn" data-filter="Rings">Rings</button>
+        <button class="nav-btn" data-filter="Bracelets">Bracelets</button>
+        <button class="nav-btn" data-filter="Chains">Chains</button>
+        <button class="nav-btn" data-filter="Sunglasses">Sunglasses</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h2>Experience the Complete Style Ritual</h2>
+          <p>At <strong>AF Collection</strong>, we take pride in curating premium watches and jewelry that embody sophistication, confidence, and timeless craftsmanship.</p>
+          <div class="hero-cta">
+            <a id="whatsapp-cta" class="btn" href="#" target="_blank">Order on WhatsApp</a>
+            <a class="btn ghost" href="#shop">Shop Now</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-image">
+            <!-- decorative -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section id="shop" class="shop container">
+      <h3 class="section-title">Shop — Featured Collections</h3>
+      <p class="section-sub">Start with these curated pieces. Add or edit items via <code>data/products.json</code>.</p>
+
+      <div id="products-grid" class="products-grid">
+        <!-- products inserted here by script -->
+      </div>
+    </section>
+
+    <!-- How to order / Contact -->
+    <section class="contact container">
+      <div class="contact-inner">
+        <div>
+          <h4>How to Order</h4>
+          <ol>
+            <li>Browse products.</li>
+            <li>Click <strong>Order</strong> on any item — it will open WhatsApp with item details prefilled.</li>
+            <li>Send your address & order quantity in the chat.</li>
+          </ol>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>WhatsApp: <a id="wa-number" href="#" target="_blank">+923251238133</a></p>
+          <p>Instagram: <em>Link your Instagram here</em></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> AF Collection</div>
+        <div>Designed for small shops — Edit <code>data/products.json</code> to add new items.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

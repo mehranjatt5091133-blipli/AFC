@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Aurum Chrono — Men's Watch",
+      "category": "Watches",
+      "price": 24999,
+      "description": "Sophisticated automatic chronograph with brushed metal finish and leather strap.",
+      "image": "https://via.placeholder.com/600x600?text=Aurum+Chrono"
+    },
+    {
+      "id": "p2",
+      "name": "Valor Signet Ring",
+      "category": "Rings",
+      "price": 6999,
+      "description": "Solid stainless signet ring with engraved crest. Classic and bold.",
+      "image": "https://via.placeholder.com/600x600?text=Valor+Ring"
+    },
+    {
+      "id": "p3",
+      "name": "Crown Link Bracelet",
+      "category": "Bracelets",
+      "price": 4999,
+      "description": "Polished link bracelet — modern and durable for daily wear.",
+      "image": "https://via.placeholder.com/600x600?text=Crown+Bracelet"
+    },
+    {
+      "id": "p4",
+      "name": "Royale Cuban Chain",
+      "category": "Chains",
+      "price": 15999,
+      "description": "Heavy Cuban chain plated for long-lasting shine. Ideal statement piece.",
+      "image": "https://via.placeholder.com/600x600?text=Royale+Chain"
+    },
+    {
+      "id": "p5",
+      "name": "Noir Aviator Sunglasses",
+      "category": "Sunglasses",
+      "price": 3999,
+      "description": "Matte black aviators with UV-protected lenses. Sleek and minimal.",
+      "image": "https://via.placeholder.com/600x600?text=Noir+Aviator"
+    }
+  ]
+}
